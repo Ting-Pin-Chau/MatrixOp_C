@@ -1,22 +1,5 @@
 #include "matrixOp.h"
 #include <stdio.h>
-int main() {
-    float matrixA[9] = {4, 7, 2, 3, 6, 1, 2, 5, 3};
-    float result[9];
-
-    MatrixInverse3x3(matrixA, result);
-
-    printf("Inverse Matrix:\n");
-    int i, j;
-    for (i = 0; i < 3; i++) {
-        for (j = 0; j < 3; j++) {
-            printf("%f ", result[i * 3 + j]);
-        }
-        printf("\n");
-    }
-
-    return 0;
-}
 void MatrixInverse3x3(float* matrixA, float* result){
     float det = matrixA[0] * (matrixA[4] * matrixA[8] - matrixA[5] * matrixA[7]) -
                 matrixA[1] * (matrixA[3] * matrixA[8] - matrixA[5] * matrixA[6]) +

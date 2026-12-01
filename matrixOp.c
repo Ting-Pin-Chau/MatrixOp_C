@@ -1,4 +1,13 @@
 #include"matrixOp.h"
+#include <stdio.h>
+int main()
+{
+    float matrixA[9] = { 1, 2, 3, 4, 5, 6, 7, 8, 9 };
+    float result;
+    MatrixDet3x3(matrixA, &result);
+    printf("Determinant: %f\n", result);
+    return 0;
+}
 void MatrixDet3x3(float* matrixA, float* result)
 {
     float a = matrixA[0];
